@@ -1,4 +1,4 @@
-name: Update pull request graph
+name: Update profile
 
 on:
   schedule:
@@ -6,26 +6,26 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [scripts/pr-graph.mjs, .github/workflows/pr-graph.yml]
+    paths: [scripts/profile.mjs, .github/workflows/profile.yml]
 
 permissions:
   contents: write
 
-concurrency: pr-graph
+concurrency: profile
 
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - run: node scripts/pr-graph.mjs
+      - run: node scripts/profile.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
-      - name: Commit if the numbers changed
+      - name: Commit if anything changed
         run: |
-          git add assets
+          git add README.md assets
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Update pull request graph'
+          git commit -m 'Update profile'
           git push
