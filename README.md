@@ -3,11 +3,11 @@
 
 <!-- profile:start -->
 
-<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+-user%3Adrdixit&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/prs-dark.svg"><img src="assets/prs-light.svg" width="520" alt="37 pull requests: 19 merged, 16 open, 2 closed"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+-user%3Adrdixit&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/prs-dark.svg"><img src="assets/prs-light.svg" width="520" alt="37 pull requests: 20 merged, 15 open, 2 closed"></picture></a>
 
 ### Open source contributions
 
-<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Acheaper-inference&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/cheaper-inference-dark.svg"><img src="assets/orgs/cheaper-inference-light.svg" width="150" alt="Cheaper Inference: 9 merged, 2 open"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Acheaper-inference&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/cheaper-inference-dark.svg"><img src="assets/orgs/cheaper-inference-light.svg" width="150" alt="Cheaper Inference: 10 merged, 1 open"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Amiurla&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/miurla-dark.svg"><img src="assets/orgs/miurla-light.svg" width="150" alt="morphic: 1 merged, 1 open"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Acodewhale-hq&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/codewhale-hq-dark.svg"><img src="assets/orgs/codewhale-hq-light.svg" width="150" alt="Codewhale: 1 merged"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Aheroui-inc&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/heroui-inc-dark.svg"><img src="assets/orgs/heroui-inc-light.svg" width="150" alt="HeroUI: 1 merged"></picture></a>
