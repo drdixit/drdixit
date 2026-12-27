@@ -1,0 +1,31 @@
+name: Update pull request graph
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/pr-graph.mjs, .github/workflows/pr-graph.yml]
+
+permissions:
+  contents: write
+
+concurrency: pr-graph
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: node scripts/pr-graph.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit if the numbers changed
+        run: |
+          git add assets
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update pull request graph'
+          git push
