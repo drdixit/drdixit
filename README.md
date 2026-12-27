@@ -3,7 +3,7 @@
 
 <!-- profile:start -->
 
-<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+-user%3Adrdixit&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/prs-dark.svg"><img src="assets/prs-light.svg" width="520" alt="42 pull requests: 22 merged, 18 open, 2 closed"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+-user%3Adrdixit&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/prs-dark.svg"><img src="assets/prs-light.svg" width="520" alt="42 pull requests: 23 merged, 17 open, 2 closed"></picture></a>
 
 ### Open source contributions
 
@@ -12,6 +12,7 @@
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Anew-usemame&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/new-usemame-dark.svg"><img src="assets/orgs/new-usemame-light.svg" width="150" alt="Calibre-Web-NextGen: 1 merged"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Acodewhale-hq&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/codewhale-hq-dark.svg"><img src="assets/orgs/codewhale-hq-light.svg" width="150" alt="Codewhale: 1 merged"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Aheroui-inc&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/heroui-inc-dark.svg"><img src="assets/orgs/heroui-inc-light.svg" width="150" alt="HeroUI: 1 merged"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Anushell&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/nushell-dark.svg"><img src="assets/orgs/nushell-light.svg" width="150" alt="Nushell Project: 1 merged"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Aoxsecurity&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/oxsecurity-dark.svg"><img src="assets/orgs/oxsecurity-light.svg" width="150" alt="OX Security: 1 merged"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Alangchain-ai&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/langchain-ai-dark.svg"><img src="assets/orgs/langchain-ai-light.svg" width="150" alt="LangChain: 3 open"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Amicrosoft&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/microsoft-dark.svg"><img src="assets/orgs/microsoft-light.svg" width="150" alt="Microsoft: 3 open, 1 closed"></picture></a>
@@ -23,7 +24,6 @@
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Alongbridge&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/longbridge-dark.svg"><img src="assets/orgs/longbridge-light.svg" width="150" alt="Longbridge: 1 open"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3AAminForou&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/AminForou-dark.svg"><img src="assets/orgs/AminForou-light.svg" width="150" alt="mcp-gsc: 1 open"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3ANousResearch&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/NousResearch-dark.svg"><img src="assets/orgs/NousResearch-light.svg" width="150" alt="Nous Research: 1 open"></picture></a>
-<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Anushell&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/nushell-dark.svg"><img src="assets/orgs/nushell-light.svg" width="150" alt="Nushell Project: 1 open"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Arouter-for-me&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/router-for-me-dark.svg"><img src="assets/orgs/router-for-me-light.svg" width="150" alt="Router-For.ME: 1 open"></picture></a>
 
 <!-- profile:end -->
