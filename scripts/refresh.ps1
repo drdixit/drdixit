@@ -11,7 +11,8 @@ param(
 $ErrorActionPreference = 'Stop'
 
 function Invoke-Checked([string]$exe, [string[]]$arguments) {
-  & $exe @arguments | Out-Host
+  $ErrorActionPreference = 'Continue' # so error text reaches the log instead of ending the run
+  & $exe @arguments 2>&1 | ForEach-Object { "$_" } | Out-Host
   if ($LASTEXITCODE) { throw "$exe $($arguments -join ' ') failed ($LASTEXITCODE)" }
 }
 
