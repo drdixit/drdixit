@@ -1,12 +1,8 @@
 name: Update profile
 
+# Manual only: the account cannot run Actions, so scripts/refresh.ps1 does the updates.
 on:
-  schedule:
-    - cron: '17 */6 * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [scripts/profile.mjs, .github/workflows/profile.yml]
 
 permissions:
   contents: write
