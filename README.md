@@ -3,15 +3,15 @@
 
 <!-- profile:start -->
 
-<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+-user%3Adrdixit&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/prs-dark.svg"><img src="assets/prs-light.svg" width="520" alt="62 pull requests: 32 merged, 28 open, 2 closed"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+-user%3Adrdixit&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/prs-dark.svg"><img src="assets/prs-light.svg" width="520" alt="62 pull requests: 35 merged, 25 open, 2 closed"></picture></a>
 
 ### Open source contributions
 
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Acheaper-inference&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/cheaper-inference-dark.svg"><img src="assets/orgs/cheaper-inference-light.svg" width="150" alt="Cheaper Inference: 10 merged, 1 open"></picture></a>
-<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Ab-editor&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/b-editor-dark.svg"><img src="assets/orgs/b-editor-light.svg" width="150" alt="b-editor: 2 merged, 2 open"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Ab-editor&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/b-editor-dark.svg"><img src="assets/orgs/b-editor-light.svg" width="150" alt="b-editor: 4 merged"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Anew-usemame&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/new-usemame-dark.svg"><img src="assets/orgs/new-usemame-light.svg" width="150" alt="Calibre-Web-NextGen: 2 merged"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Amiurla&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/miurla-dark.svg"><img src="assets/orgs/miurla-light.svg" width="150" alt="morphic: 2 merged"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Abrekkylab&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/brekkylab-dark.svg"><img src="assets/orgs/brekkylab-light.svg" width="150" alt="BrekkyLab: 1 merged, 4 open"></picture></a>
-<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Anew-usemame&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/new-usemame-dark.svg"><img src="assets/orgs/new-usemame-light.svg" width="150" alt="Calibre-Web-NextGen: 1 merged, 1 open"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Agarethgeorge&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/garethgeorge-dark.svg"><img src="assets/orgs/garethgeorge-light.svg" width="150" alt="backrest: 1 merged"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Acodewhale-hq&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/codewhale-hq-dark.svg"><img src="assets/orgs/codewhale-hq-light.svg" width="150" alt="Codewhale: 1 merged"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Aeasystats&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/easystats-dark.svg"><img src="assets/orgs/easystats-light.svg" width="150" alt="easystats: 1 merged"></picture></a>
