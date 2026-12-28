@@ -3,7 +3,7 @@
 
 <!-- profile:start -->
 
-<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+-user%3Adrdixit&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/prs-dark.svg"><img src="assets/prs-light.svg" width="520" alt="62 pull requests: 35 merged, 25 open, 2 closed"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+-user%3Adrdixit&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/prs-dark.svg"><img src="assets/prs-light.svg" width="520" alt="64 pull requests: 36 merged, 25 open, 3 closed"></picture></a>
 
 ### Open source contributions
 
@@ -13,7 +13,7 @@
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Amiurla&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/miurla-dark.svg"><img src="assets/orgs/miurla-light.svg" width="150" alt="morphic: 2 merged"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Abrekkylab&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/brekkylab-dark.svg"><img src="assets/orgs/brekkylab-light.svg" width="150" alt="BrekkyLab: 1 merged, 4 open"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Agarethgeorge&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/garethgeorge-dark.svg"><img src="assets/orgs/garethgeorge-light.svg" width="150" alt="backrest: 1 merged"></picture></a>
-<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Acodewhale-hq&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/codewhale-hq-dark.svg"><img src="assets/orgs/codewhale-hq-light.svg" width="150" alt="Codewhale: 1 merged"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Acodewhale-hq&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/codewhale-hq-dark.svg"><img src="assets/orgs/codewhale-hq-light.svg" width="150" alt="Codewhale: 1 merged, 1 closed"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Aeasystats&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/easystats-dark.svg"><img src="assets/orgs/easystats-light.svg" width="150" alt="easystats: 1 merged"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Achasefleming&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/chasefleming-dark.svg"><img src="assets/orgs/chasefleming-light.svg" width="150" alt="elem-go: 1 merged"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3AHebbian-Robotics&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/Hebbian-Robotics-dark.svg"><img src="assets/orgs/Hebbian-Robotics-light.svg" width="150" alt="Hebbian Robotics (YC S26): 1 merged"></picture></a>
@@ -21,6 +21,7 @@
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Alongbridge&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/longbridge-dark.svg"><img src="assets/orgs/longbridge-light.svg" width="150" alt="Longbridge: 1 merged"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Anushell&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/nushell-dark.svg"><img src="assets/orgs/nushell-light.svg" width="150" alt="Nushell Project: 1 merged"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Aoxsecurity&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/oxsecurity-dark.svg"><img src="assets/orgs/oxsecurity-light.svg" width="150" alt="OX Security: 1 merged"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3AIkarusAILabs&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/IkarusAILabs-dark.svg"><img src="assets/orgs/IkarusAILabs-light.svg" width="150" alt="SafeAI: 1 merged"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Alangchain-ai&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/langchain-ai-dark.svg"><img src="assets/orgs/langchain-ai-light.svg" width="150" alt="LangChain: 3 open"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Amicrosoft&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/microsoft-dark.svg"><img src="assets/orgs/microsoft-light.svg" width="150" alt="Microsoft: 3 open, 1 closed"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Aardia-browser&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/ardia-browser-dark.svg"><img src="assets/orgs/ardia-browser-light.svg" width="150" alt="Ardia: 1 open"></picture></a>
