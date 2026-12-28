@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="44" viewBox="0 0 150 44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<clipPath id="a"><rect y="4" width="30" height="30" rx="7"/></clipPath>
+<g clip-path="url(#a)"><rect y="4" width="30" height="30" fill="#fff"/><image y="4" width="30" height="30" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAAAAACreq1xAAACSklEQVR4nOyXz2sUMRTH307rbm3pRZTSFepJRRQUFY/1JohePPaiIIii6MGjf4MevIpFPHiSiuCPVhFB9OCC6E1EQRBrpYuziGi3U3b2STJ57GSdH28mWbCQb0ryvtnMpy+TSZjxwLIc0AEd0AHXKXCYgj7t2l+DtRdfyRprehUR0d9OXtOeh5+XPl6tkmXpJUrNko9ropX+W6qaKDVPPq4ZlFr1itzDvu7pmS2V5ZtvZQxjogKojf6mnxlqaRkeDYVrH4jceWEQcZwGF39szsjZjVyMZpe9GizgpKxhSlQAG6i7PFANGrIGrGhjLQD1sfaAFdtAzxoQbWfYjjIMrQE/yBqWMndrEeA1X9TBdU6G2f9O6dPeY5PD/tP3nEtYQPh2gyI797BIDowM953cHC1dp3nvNe+SzPNw9x91/iFieAQA5g3Pw7OjFAF4py3cwwkKRBnPnXI+sEuBKCO9HVgKKHbvDzKiBL2dXQoo/m4HFAHAYwpSlf8MvDl8YUqN+jl3KzfDfCA0GhRx5HEHckt2hrSgO07UsfXgnXbcltopT9Tr1opwwaHIPTfcKQBwaqNoq+c4GbKAdVnDNvLGwCGtsZBh3xIZABMR9jIE8wwHBcSkxgTYSTgZywHVoizLGnzzDFVOd6O3mjvUXeJwQA3YOH65js3Z+5wMU4Arm2TzS9mFBRXEOrvxkzx3yuobZ458XI9A6tUadXC0cxERFy+R1XXlO2L4bCvZxHX8p4wdDL+kf9xWa+2O1jFAeZxBDuiADuiA/x/w7wDWQMvJLgloowAAAABJRU5ErkJggg=="/></g>
+<rect x=".5" y="4.5" width="29" height="29" rx="6.5" fill="none" stroke="#808890" stroke-opacity=".35"/>
+<text x="38" y="16" font-size="12.5" font-weight="600" fill="#f0f6fc">Hebbian Robotics …</text>
+<rect x="38" y="23" width="8" height="8" rx="2" fill="#3fb950"/>
+</svg>

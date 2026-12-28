@@ -3,7 +3,7 @@
 
 <!-- profile:start -->
 
-<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+-user%3Adrdixit&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/prs-dark.svg"><img src="assets/prs-light.svg" width="520" alt="42 pull requests: 25 merged, 15 open, 2 closed"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+-user%3Adrdixit&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/prs-dark.svg"><img src="assets/prs-light.svg" width="520" alt="47 pull requests: 25 merged, 20 open, 2 closed"></picture></a>
 
 ### Open source contributions
 
@@ -19,12 +19,17 @@
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Alangchain-ai&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/langchain-ai-dark.svg"><img src="assets/orgs/langchain-ai-light.svg" width="150" alt="LangChain: 3 open"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Amicrosoft&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/microsoft-dark.svg"><img src="assets/orgs/microsoft-light.svg" width="150" alt="Microsoft: 3 open, 1 closed"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Aardia-browser&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/ardia-browser-dark.svg"><img src="assets/orgs/ardia-browser-light.svg" width="150" alt="Ardia: 1 open"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Agarethgeorge&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/garethgeorge-dark.svg"><img src="assets/orgs/garethgeorge-light.svg" width="150" alt="backrest: 1 open"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Amonocongo&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/monocongo-dark.svg"><img src="assets/orgs/monocongo-light.svg" width="150" alt="climate_indices: 1 open"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Achasefleming&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/chasefleming-dark.svg"><img src="assets/orgs/chasefleming-light.svg" width="150" alt="elem-go: 1 open"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Aspring1843&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/spring1843-dark.svg"><img src="assets/orgs/spring1843-light.svg" width="150" alt="go-dsa: 1 open"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3AHebbian-Robotics&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/Hebbian-Robotics-dark.svg"><img src="assets/orgs/Hebbian-Robotics-light.svg" width="150" alt="Hebbian Robotics (YC S26): 1 open"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Ak3s-io&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/k3s-io-dark.svg"><img src="assets/orgs/k3s-io-light.svg" width="150" alt="k3s-io: 1 open"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Akeptinventory&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/keptinventory-dark.svg"><img src="assets/orgs/keptinventory-light.svg" width="150" alt="Kept: 1 open"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3AAminForou&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/AminForou-dark.svg"><img src="assets/orgs/AminForou-light.svg" width="150" alt="mcp-gsc: 1 open"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3ANousResearch&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/NousResearch-dark.svg"><img src="assets/orgs/NousResearch-light.svg" width="150" alt="Nous Research: 1 open"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Arouter-for-me&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/router-for-me-dark.svg"><img src="assets/orgs/router-for-me-light.svg" width="150" alt="Router-For.ME: 1 open"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3AJiHong88&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/JiHong88-dark.svg"><img src="assets/orgs/JiHong88-light.svg" width="150" alt="suneditor: 1 open"></picture></a>
 
 <!-- profile:end -->
 
