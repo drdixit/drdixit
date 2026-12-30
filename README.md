@@ -3,7 +3,7 @@
 
 <!-- profile:start -->
 
-<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+-user%3Adrdixit&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/prs-dark.svg"><img src="assets/prs-light.svg" width="520" alt="138 pull requests: 96 merged, 38 open, 4 closed"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+-user%3Adrdixit&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/prs-dark.svg"><img src="assets/prs-light.svg" width="520" alt="140 pull requests: 96 merged, 40 open, 4 closed"></picture></a>
 
 ### Open source contributions
 
@@ -41,6 +41,7 @@
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Aversion-fox&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/version-fox-dark.svg"><img src="assets/orgs/version-fox-light.svg" width="150" alt="VersionFox: 1 merged"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Amicrosoft&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/microsoft-dark.svg"><img src="assets/orgs/microsoft-light.svg" width="150" alt="Microsoft: 3 open, 1 closed"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3AEschatiaLabs&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/EschatiaLabs-dark.svg"><img src="assets/orgs/EschatiaLabs-light.svg" width="150" alt="Eschatia Labs: 2 open"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Astackshy&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/stackshy-dark.svg"><img src="assets/orgs/stackshy-light.svg" width="150" alt="stackshy: 2 open"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Aardia-browser&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/ardia-browser-dark.svg"><img src="assets/orgs/ardia-browser-light.svg" width="150" alt="Ardia: 1 open"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Asaksham10arora-dotcom&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/saksham10arora-dotcom-dark.svg"><img src="assets/orgs/saksham10arora-dotcom-light.svg" width="150" alt="ecx: 1 open"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Aspring1843&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/spring1843-dark.svg"><img src="assets/orgs/spring1843-light.svg" width="150" alt="go-dsa: 1 open"></picture></a>
