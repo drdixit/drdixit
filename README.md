@@ -3,15 +3,15 @@
 
 <!-- profile:start -->
 
-<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+-user%3Adrdixit&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/prs-dark.svg"><img src="assets/prs-light.svg" width="520" alt="141 pull requests: 103 merged, 34 open, 4 closed"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+-user%3Adrdixit&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/prs-dark.svg"><img src="assets/prs-light.svg" width="520" alt="141 pull requests: 107 merged, 30 open, 4 closed"></picture></a>
 
 ### Open source contributions
 
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Ab-editor&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/b-editor-dark.svg"><img src="assets/orgs/b-editor-light.svg" width="150" alt="b-editor: 14 merged"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Acheaper-inference&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/cheaper-inference-dark.svg"><img src="assets/orgs/cheaper-inference-light.svg" width="150" alt="Cheaper Inference: 11 merged"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Amartian56&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/martian56-dark.svg"><img src="assets/orgs/martian56-light.svg" width="150" alt="redcell: 9 merged, 6 open"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Abrekkylab&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/brekkylab-dark.svg"><img src="assets/orgs/brekkylab-light.svg" width="150" alt="BrekkyLab: 8 merged"></picture></a>
-<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Amartian56&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/martian56-dark.svg"><img src="assets/orgs/martian56-light.svg" width="150" alt="redcell: 6 merged, 9 open"></picture></a>
-<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Ahigher-kinded-j&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/higher-kinded-j-dark.svg"><img src="assets/orgs/higher-kinded-j-light.svg" width="150" alt="Higher-Kinded-J: 5 merged, 2 open"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Ahigher-kinded-j&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/higher-kinded-j-dark.svg"><img src="assets/orgs/higher-kinded-j-light.svg" width="150" alt="Higher-Kinded-J: 6 merged, 1 open"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3AIkarusAILabs&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/IkarusAILabs-dark.svg"><img src="assets/orgs/IkarusAILabs-light.svg" width="150" alt="SafeAI: 5 merged"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Anew-usemame&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/new-usemame-dark.svg"><img src="assets/orgs/new-usemame-light.svg" width="150" alt="Calibre-Web-NextGen: 4 merged"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Abrunnojob&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/brunnojob-dark.svg"><img src="assets/orgs/brunnojob-light.svg" width="150" alt="patchscope: 4 merged"></picture></a>
