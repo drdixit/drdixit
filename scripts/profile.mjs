@@ -14,10 +14,37 @@ const THEMES = {
   dark: { ink: '#f0f6fc', muted: '#9198a1', merged: '#ab7df8', open: '#3fb950', closed: '#f85149' },
 };
 
+const CONCURRENCY = 4;
+const MAX_ATTEMPTS = 3;
 const escape = (s) => s.replace(/[&<>"]/g, (ch) => `&#${ch.charCodeAt(0)};`);
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+async function fetchWithRetry(url, init) {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      const res = await fetch(url, init);
+      if (res.ok || (res.status < 500 && res.status !== 429) || attempt >= MAX_ATTEMPTS) return res;
+    } catch (err) {
+      if (attempt >= MAX_ATTEMPTS) throw err;
+    }
+    await sleep(attempt * 1000);
+  }
+}
+
+async function mapConcurrent(items, limit, fn) {
+  const results = new Array(items.length);
+  let next = 0;
+  await Promise.all(Array.from({ length: Math.min(limit, items.length) }, async () => {
+    while (next < items.length) {
+      const i = next++;
+      results[i] = await fn(items[i], i);
+    }
+  }));
+  return results;
+}
 
 async function api(path) {
-  const res = await fetch(`https://api.github.com/${path}`, {
+  const res = await fetchWithRetry(`https://api.github.com/${path}`, {
     headers: {
       accept: 'application/vnd.github+json',
       ...(process.env.GITHUB_TOKEN && { authorization: `Bearer ${process.env.GITHUB_TOKEN}` }),
@@ -84,12 +111,12 @@ ${all.slice(0, max).map((s, i) => square(38 + (i % perRow) * 10, 23 + Math.floor
 
 async function organizations(prs) {
   const owners = [...new Set(prs.map((pr) => pr.owner))].filter((owner) => !OWN_ORGS.includes(owner));
-  const orgs = await Promise.all(owners.map(async (owner) => {
+  const orgs = await mapConcurrent(owners, CONCURRENCY, async (owner) => {
     const theirs = prs.filter((pr) => pr.owner === owner);
     const n = tally(theirs);
     if (!n.merged && !n.open) return null; // nothing accepted or under review
     const profile = await api(`users/${owner}`);
-    const image = await fetch(`${profile.avatar_url}&s=80`);
+    const image = await fetchWithRetry(`${profile.avatar_url}&s=80`);
     if (!image.ok) throw new Error(`Could not load the avatar for ${owner} (${image.status})`);
     const data = Buffer.from(await image.arrayBuffer()).toString('base64');
     return {
@@ -99,7 +126,7 @@ async function organizations(prs) {
       label: profile.type === 'User' ? theirs[0].repo : profile.name || owner,
       avatar: `data:${image.headers.get('content-type')};base64,${data}`,
     };
-  }));
+  });
   return orgs.filter(Boolean).sort((a, b) =>
     b.n.merged - a.n.merged || b.n.open - a.n.open || a.label.localeCompare(b.label, 'en'));
 }
