@@ -3,7 +3,7 @@
 
 <!-- profile:start -->
 
-<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+-user%3Adrdixit&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/prs-dark.svg"><img src="assets/prs-light.svg" width="520" alt="154 pull requests: 120 merged, 30 open, 4 closed"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+-user%3Adrdixit&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/prs-dark.svg"><img src="assets/prs-light.svg" width="520" alt="155 pull requests: 120 merged, 31 open, 4 closed"></picture></a>
 
 ### Open source contributions
 
@@ -14,7 +14,7 @@
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Abrekkylab&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/brekkylab-dark.svg"><img src="assets/orgs/brekkylab-light.svg" width="150" alt="BrekkyLab: 8 merged"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Abrunnojob&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/brunnojob-dark.svg"><img src="assets/orgs/brunnojob-light.svg" width="150" alt="patchscope: 7 merged"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3AIkarusAILabs&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/IkarusAILabs-dark.svg"><img src="assets/orgs/IkarusAILabs-light.svg" width="150" alt="SafeAI: 5 merged"></picture></a>
-<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Allmmanorg&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/llmmanorg-dark.svg"><img src="assets/orgs/llmmanorg-light.svg" width="150" alt="llmmanorg: 4 merged, 2 open"></picture></a>
+<a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Allmmanorg&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/llmmanorg-dark.svg"><img src="assets/orgs/llmmanorg-light.svg" width="150" alt="llmmanorg: 4 merged, 3 open"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Anew-usemame&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/new-usemame-dark.svg"><img src="assets/orgs/new-usemame-light.svg" width="150" alt="Calibre-Web-NextGen: 4 merged"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Allm4s&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/llm4s-dark.svg"><img src="assets/orgs/llm4s-light.svg" width="150" alt="LLM4S: 3 merged, 1 open"></picture></a>
 <a href="https://github.com/search?q=is%3Apr+author%3Adrdixit+user%3Arasonyang&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orgs/rasonyang-dark.svg"><img src="assets/orgs/rasonyang-light.svg" width="150" alt="freesbc: 3 merged"></picture></a>
